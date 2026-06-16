@@ -13,5 +13,6 @@ Just put the jar in mods with Fabric api 1.21.11, no loaders needed because the 
 ## Special thanks
 
 1. Stardust Solutions -- For being goated
-2. Qu1ckPlay -- For providing jar
-3. Bobtu56 -- Reverse engineering and basically everything else
+2. Istanbul Club -- For also being goated
+3. Qu1ckPlay -- For providing jar
+4. Bobtu56 -- Reverse engineering and basically everything else
